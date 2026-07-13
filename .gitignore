@@ -169,6 +169,16 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.env.local
+.env.*.local
+
+# Other secret files
+*.key
+*.pem
+
+# Secret folders
+/secrets/
+/config/*.env
 
 # Spyder project settings
 .spyderproject
